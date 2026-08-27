@@ -148,7 +148,7 @@ This project is licensed under the **MIT License** – see the [LICENSE](LICENSE
 
 ---
 
-**Made with ❤️ by [Your Name]**
+**Made with ❤️ by yashfa waseem**
 ```
 
 ---
